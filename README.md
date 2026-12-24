@@ -4,7 +4,7 @@ Clean, commented solutions to the LeetCode **SQL 50** study plan, plus extra dat
 Each file includes the problem link, difficulty and my approach.
 
 ## Progress
-**SQL 50:** 4 / 50 solved
+**SQL 50:** 5 / 50 solved
 
 | # | Problem | Topic | Difficulty | Solution |
 |---|---------|-------|------------|----------|
@@ -12,3 +12,4 @@ Each file includes the problem link, difficulty and my approach.
 | 584 | Find Customer Referee | Select | Easy | [SQL](select/584-find-customer-referee.sql) |
 | 595 | Big Countries | Select | Easy | [SQL](select/595-big-countries.sql) |
 | 1148 | Article Views I | Select | Easy | [SQL](select/1148-article-views-i.sql) |
+| 1683 | Invalid Tweets | Select | Easy | [SQL](select/1683-invalid-tweets.sql) |
