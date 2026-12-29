@@ -4,7 +4,7 @@ Clean, commented solutions to the LeetCode **SQL 50** study plan, plus extra dat
 Each file includes the problem link, difficulty and my approach.
 
 ## Progress
-**SQL 50:** 7 / 50 solved
+**SQL 50:** 8 / 50 solved
 
 | # | Problem | Topic | Difficulty | Solution |
 |---|---------|-------|------------|----------|
@@ -15,3 +15,4 @@ Each file includes the problem link, difficulty and my approach.
 | 1683 | Invalid Tweets | Select | Easy | [SQL](select/1683-invalid-tweets.sql) |
 | 1378 | Replace Employee ID With The Unique Identifier | Basic Joins | Easy | [SQL](basic-joins/1378-replace-employee-id-with-the-unique-identifier.sql) |
 | 1068 | Product Sales Analysis I | Basic Joins | Easy | [SQL](basic-joins/1068-product-sales-analysis-i.sql) |
+| 1581 | Customer Who Visited but Did Not Make Any Transactions | Basic Joins | Easy | [SQL](basic-joins/1581-customer-who-visited-but-did-not-make-any-transactions.sql) |
